@@ -1,1 +1,1 @@
-Blog sute with comment section
+Blog site with comment section
